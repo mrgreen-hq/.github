@@ -3,35 +3,47 @@
 </p>
 
 <p align="center">
-  <a href="https://mrgreen.sh/es"><strong>MrGreen</strong></a> &nbsp; · &nbsp;
-  <a href="https://chat.mrgreen.sh/">Chat</a> &nbsp; · &nbsp;
-  <a href="https://docs.mrgreen.sh/">Documentación de la API</a> &nbsp; · &nbsp;
-  <a href="https://github.com/mrgreen-hq/bloodcode">BloodCode</a> &nbsp; · &nbsp;
+  <a href="https://mrgreen.sh/es"><img src="https://raw.githubusercontent.com/mrgreen-hq/.github/main/profile/assets/mrgreen-avatar.png" width="28" height="28" align="absmiddle" alt="MrGreen"></a> &nbsp;
+  <a href="https://github.com/mrgreen-hq/bloodcode#descargas"><strong>BloodCode</strong></a> &nbsp;·
+  <a href="https://chat.mrgreen.sh/">Chat</a> &nbsp;·
+  <a href="https://docs.mrgreen.sh/">API</a> &nbsp;·
   <a href="https://github.com/mrgreen-hq/.github/blob/main/profile/README.en.md">English</a>
 </p>
 
-**Creamos herramientas para quienes escriben código y protegen aplicaciones.** Con MrGreen puedes revisar una configuración, entender una alerta y preparar una corrección que tu equipo pueda comprobar.
+**En MrGreen creamos herramientas de ciberseguridad para desarrolladores y equipos de seguridad.** Puedes revisar código en tu equipo, clasificar alertas sin conexión o consultar un modelo desde tu aplicación.
 
 ## [BloodCode](https://github.com/mrgreen-hq/bloodcode)
 
-Un editor de escritorio escrito en Blood para **Windows, Linux y macOS**. Trabaja sin conexión, selecciona una función y pide a un agente que proponga pruebas. Antes de compartir el fragmento puedes revisar el mensaje, el destino y los permisos.
+Editor de escritorio escrito en **Blood** para Windows x64, Linux x64 y macOS 15 o posterior en Apple Silicon. Selecciona una función y pide al agente pruebas para los casos límite. Antes de enviar la consulta, revisa el fragmento, el modelo y los permisos.
 
-[![BloodCode con un proyecto de ejemplo. Una función seleccionada y una petición de pruebas en el panel de agentes.](https://raw.githubusercontent.com/mrgreen-hq/bloodcode/main/docs/assets/desktop.png)](https://github.com/mrgreen-hq/bloodcode#descargas)
+[![BloodCode en Linux con una función seleccionada y una solicitud de pruebas en el panel de agentes.](https://raw.githubusercontent.com/mrgreen-hq/bloodcode/main/docs/assets/desktop.png)](https://github.com/mrgreen-hq/bloodcode)
 
-**Prueba MrGreen Cyber sin clave.** Abre dos alertas ficticias de Wazuh en el editor y genera un resumen local por gravedad. También puedes usar exportaciones de Elastic Security y Microsoft Sentinel. El servidor MCP y las tres habilidades vienen en el paquete.
+[**Descargar 0.7.0 preliminar**](https://github.com/mrgreen-hq/bloodcode/releases/tag/v0.7.0) · [Instalación y firmas](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/releases/0.7.0.md#instalar-o-actualizar) · [Sumas SHA-256](https://github.com/mrgreen-hq/bloodcode/releases/download/v0.7.0/SHA256SUMS)
 
-[**Descargar BloodCode**](https://github.com/mrgreen-hq/bloodcode#descargas) · [Ejemplo de un minuto](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#prueba-de-un-minuto) · [MCP y skills](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#conectar-un-cliente-de-agentes-por-mcp) · [Licencia de uso](https://github.com/mrgreen-hq/bloodcode/blob/main/LICENSE)
+### Prueba MrGreen Cyber en un minuto
 
-## Otros puntos de entrada
+Abre [dos alertas de ejemplo de Wazuh](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#prueba-de-un-minuto) en BloodCode. Selecciona el JSON y elige **Agentes → MrGreen Cyber → Wazuh → Triaje**. Activa el resumen de la selección y pulsa **Vista previa**.
 
-| Si quieres… | Empieza por… |
+Verás **una alerta crítica y una media**. El recuento se calcula en tu equipo, sin red ni clave. También puedes trabajar con exportaciones de Elastic Security y Microsoft Sentinel. Enviar el borrador a un agente requiere una confirmación aparte.
+
+[Conectar un cliente MCP](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#conectar-un-cliente-de-agentes-por-mcp) · [Skills de triaje, cronología y remediación](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#habilidades-para-los-agentes)
+
+## Chat y API
+
+| Para empezar | Qué puedes hacer |
 | --- | --- |
-| Entender una cabecera HTTP con un ejemplo sin datos privados | [Chat de ciberseguridad](https://chat.mrgreen.sh/) · Sin registro |
-| Conectar una aplicación a los modelos de MrGreen | [Inicio rápido de la API](https://docs.mrgreen.sh/) · [Catálogo de modelos](https://docs.mrgreen.sh/#models) |
-| Ver cómo se documenta un hallazgo de seguridad | [Explorar la demo de MrGreen](https://mrgreen.sh/es) |
+| [Abrir el chat](https://chat.mrgreen.sh/) | Prueba Lite sin registro ni clave. Pregunta «¿Qué información falta para priorizar una alerta?» y usa datos ficticios. |
+| [Hacer tu primera solicitud](https://docs.mrgreen.sh/#primera-solicitud) | Consulta los [modelos disponibles](https://docs.mrgreen.sh/#models) y revisa el [coste](https://docs.mrgreen.sh/#pricing) antes de enviar datos. |
+| [Explorar la demo](https://mrgreen.sh/es) | Revisa un informe de ejemplo y comprueba cómo se documentan los hallazgos y las correcciones. |
 
-## Participa
+En BloodCode 0.7.0, Lite aún está pendiente de activación. Los demás modelos de MrGreen requieren clave y pueden generar cargos.
 
-¿Encontraste un fallo en el editor? [Abre una incidencia con un ejemplo reproducible](https://github.com/mrgreen-hq/bloodcode/issues/new/choose) o consulta [cómo contribuir](https://github.com/mrgreen-hq/bloodcode/blob/main/CONTRIBUTING.md). Para una posible vulnerabilidad, utiliza el [canal privado de seguridad](https://github.com/mrgreen-hq/bloodcode/blob/main/SECURITY.md).
+## Ayuda y colaboración
 
-[Contacto y licencias](mailto:hello@mrgreen.sh) · [Estado de la API](https://api.mrgreen.sh/healthz)
+- **Fallo del editor** · [Informa del error](https://github.com/mrgreen-hq/bloodcode/issues/new?template=bug.yml) con versión, sistema, pasos mínimos y resultado esperado. Usa un proyecto ficticio.
+- **Posible vulnerabilidad** · Sigue la [guía de comunicación privada](https://github.com/mrgreen-hq/bloodcode/blob/main/SECURITY.md). Omite claves, registros completos y datos de clientes.
+- **Mejoras** · [Propón una función](https://github.com/mrgreen-hq/bloodcode/issues/new?template=feature.yml) o consulta [cómo compilar, probar y contribuir](https://github.com/mrgreen-hq/bloodcode/blob/main/CONTRIBUTING.md).
+
+El [uso personal no comercial de BloodCode](https://github.com/mrgreen-hq/bloodcode/blob/main/LICENSE) es gratuito. Las empresas, organizaciones y profesionales necesitan una [licencia comercial](mailto:hello@mrgreen.sh?subject=Licencia%20de%20BloodCode).
+
+[Estado de la API](https://api.mrgreen.sh/healthz) · [Contacto](mailto:hello@mrgreen.sh) · [Identidad de MrGreen](https://github.com/mrgreen-hq/.github#identidad-visual)
