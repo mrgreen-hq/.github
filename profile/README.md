@@ -20,7 +20,7 @@ Un editor de escritorio escrito en Blood para **Windows, Linux y macOS**. Trabaj
 
 **Prueba MrGreen Cyber sin clave.** Abre dos alertas ficticias de Wazuh en el editor y genera un resumen local por gravedad. También puedes usar exportaciones de Elastic Security y Microsoft Sentinel. El servidor MCP y las tres habilidades vienen en el paquete.
 
-[**Descargar BloodCode**](https://github.com/mrgreen-hq/bloodcode#descargas) · [Ejemplo de un minuto](https://github.com/mrgreen-hq/bloodcode#mrgreen-cyber) · [MCP y skills](https://github.com/mrgreen-hq/bloodcode#mcp-y-skills) · [Licencia de uso](https://github.com/mrgreen-hq/bloodcode/blob/main/LICENSE)
+[**Descargar BloodCode**](https://github.com/mrgreen-hq/bloodcode#descargas) · [Ejemplo de un minuto](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#prueba-de-un-minuto) · [MCP y skills](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/security-harness.md#conectar-un-cliente-de-agentes-por-mcp) · [Licencia de uso](https://github.com/mrgreen-hq/bloodcode/blob/main/LICENSE)
 
 ## Otros puntos de entrada
 

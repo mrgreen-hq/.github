@@ -4,15 +4,15 @@
 
 **We build tools for people who write code and protect applications.** Review a configuration, make sense of a security alert and plan a fix your team can verify.
 
-## [BloodCode](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/README.en.md)
+## [BloodCode](https://github.com/mrgreen-hq/bloodcode)
 
 BloodCode is a desktop editor written in Blood for Windows, Linux and macOS. Work offline, select a function and ask an agent to propose tests. Review the prompt, destination and permissions before sending anything.
 
-[![BloodCode on Linux with code and a draft request for tests](https://raw.githubusercontent.com/mrgreen-hq/bloodcode/main/docs/assets/desktop.png)](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/README.en.md#download)
+[![BloodCode on Linux with code and a draft request for tests](https://raw.githubusercontent.com/mrgreen-hq/bloodcode/main/docs/assets/desktop.png)](https://github.com/mrgreen-hq/bloodcode/releases/tag/v0.7.0)
 
-Try [MrGreen Cyber with two sample alerts](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/README.en.md#try-mrgreen-cyber-offline). The editor counts alerts by severity from Wazuh, Elastic Security or Microsoft Sentinel exports. You can preview the result locally without an API key. Each package includes a local MCP server and three skills for triage, timelines and remediation.
+Try [MrGreen Cyber with two sample alerts](https://github.com/mrgreen-hq/bloodcode/blob/cd618fae9987bf9d782de5130755e6466b33d196/docs/README.en.md#try-mrgreen-cyber-offline). The editor counts alerts by severity from Wazuh, Elastic Security or Microsoft Sentinel exports. You can preview the result locally without an API key. Each package includes a local MCP server and three skills for triage, timelines and remediation.
 
-[Download the editor](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/README.en.md#download) · [Connect an MCP client](https://github.com/mrgreen-hq/bloodcode/blob/main/docs/README.en.md#connect-an-mcp-client) · [License](https://github.com/mrgreen-hq/bloodcode/blob/main/LICENSE)
+[Download 0.7.0 (preview)](https://github.com/mrgreen-hq/bloodcode/releases/tag/v0.7.0) · [Connect an MCP client](https://github.com/mrgreen-hq/bloodcode/blob/cd618fae9987bf9d782de5130755e6466b33d196/docs/README.en.md#connect-an-mcp-client) · [License](https://github.com/mrgreen-hq/bloodcode/blob/main/LICENSE)
 
 ## More from MrGreen
 
